@@ -12,7 +12,7 @@ import {
   ListItemText,
   Paper,
 } from '@mui/material';
-import Grid from '@mui/material/Grid2'; // 👈 To jest nowy Grid w MUI v6
+import Grid from '@mui/material/Grid'; // 👈 To jest nowy Grid w MUI v6
 
 export default function SimpleDashboard() {
   return (
@@ -55,22 +55,22 @@ export default function SimpleDashboard() {
         </Typography>
 
         <Grid container spacing={3}>
-          <Grid xs={12} sm={6} md={3}>
+          {/* <Grid xs={12} sm={6} md={3}>
             <Paper sx={{ p: 2 }}>
               <Typography variant="h6">Sprawy dzisiaj</Typography>
               <Typography variant="h3" color="primary">
                 24
               </Typography>
             </Paper>
-          </Grid>
-          <Grid xs={12} sm={6} md={3}>
+          </Grid> */}
+          {/* <Grid xs={12} sm={6} md={3}>
             <Paper sx={{ p: 2 }}>
               <Typography variant="h6">Nowi użytkownicy</Typography>
               <Typography variant="h3" color="secondary">
                 7
               </Typography>
             </Paper>
-          </Grid>
+          </Grid> */}
         </Grid>
       </Box>
     </Box>
