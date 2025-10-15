@@ -1,4 +1,5 @@
-import Image from "next/image";
+"use client"
+import { Button, Typography } from '@mui/material';
 
 export default function Home() {
   return (
@@ -10,6 +11,8 @@ export default function Home() {
     <p className="text-center sm:text-left text-base sm:text-lg max-w-xl text-muted-foreground">
       Witaj w wewnętrznej aplikacji do zarządzania sprawami sądowymi. Zaloguj się, aby przeglądać sprawy, przesłuchania, dokumenty i zarządzać uczestnikami.
     </p>
+    <Typography variant="h4">Witaj w MUI</Typography>
+      <Button variant="contained" color="primary">Kliknij mnie</Button>
 
     <ol className="list-inside list-decimal text-sm/6 text-center sm:text-left font-[family-name:var(--font-geist-mono)]">
       <li className="mb-2 tracking-[-.01em]">
